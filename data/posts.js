@@ -1,0 +1,58 @@
+const posts = [
+  {
+    user: "Sameer",
+    id: 1000,
+    img: "pothole.jpg",
+    issue: "potholes everywhere",
+    upvotes: "50",
+    date: "18/09/2025",
+    location: "Jagatpura(view on map)",
+  },
+  {
+    user: "Priyanshu",
+    id: 1001,
+    img: "treefall.jpg",
+    issue: "potholes everywhere",
+    upvotes: "120",
+    date: "01/09/2025",
+    location: "Vidhani",
+  },
+  {
+    user: "Suyash",
+    id: 1002,
+    img: "garbage.jpeg",
+    issue: "Street light malfunctioning",
+    upvotes: "50",
+    date: "27/08/2025",
+    location: "Sitapura",
+  },
+  {
+    user: "Shreya",
+    id: 1003,
+    img: "pothole2.jpg",
+    issue: "potholes everywhere",
+    upvotes: "50",
+    date: "20/08/2025",
+    location: "Sitapura",
+  },
+  {
+    user: "Veshnavi",
+    id: 1004,
+    img: "streetlight.jpg",
+    issue: "potholes everywhere",
+    upvotes: "50",
+    date: "15/08/2025",
+    location: "Sitapura",
+  },
+  {
+    user: "Sanya",
+    id: 1004,
+    img: "pothole.jpg",
+    issue: "potholes everywhere",
+    upvotes: "50",
+    date: "10/08/2025",
+    location: "Sitapura",
+  },
+];
+
+export default posts;
